@@ -1,0 +1,68 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "crystal_primary",
+      "value": "#6B46C1"
+    },
+    {
+      "name": "crystal_secondary",
+      "value": "#3B82F6"
+    },
+    {
+      "name": "crystal_accent",
+      "value": "#8B5CF6"
+    },
+    {
+      "name": "crystal_background",
+      "value": "#F8FAFC"
+    },
+    {
+      "name": "crystal_surface",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "crystal_text_primary",
+      "value": "#1E293B"
+    },
+    {
+      "name": "crystal_text_secondary",
+      "value": "#64748B"
+    },
+    {
+      "name": "crystal_border",
+      "value": "#E2E8F0"
+    },
+    {
+      "name": "crystal_success",
+      "value": "#10B981"
+    },
+    {
+      "name": "crystal_warning",
+      "value": "#F59E0B"
+    },
+    {
+      "name": "crystal_error",
+      "value": "#EF4444"
+    },
+    {
+      "name": "crystal_dark_background",
+      "value": "#0F172A"
+    },
+    {
+      "name": "crystal_dark_surface",
+      "value": "#1E293B"
+    },
+    {
+      "name": "crystal_dark_text_primary",
+      "value": "#F1F5F9"
+    },
+    {
+      "name": "crystal_dark_text_secondary",
+      "value": "#94A3B8"
+    }
+  ]
+}

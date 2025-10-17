@@ -1,0 +1,17 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/GuidePage",
+    "pages/LabPage",
+    "pages/ConcurrentPage",
+    "pages/ProjectPage",
+    "pages/RubyVsCrystalPage",
+    "pages/TypeInferencePage",
+    "pages/MacroExpansionPage",
+    "pages/FiberChannelPage",
+    "pages/PerformanceTestPage",
+    "pages/CodeMigrationPage",
+    "pages/WebFrameworkPage",
+    "pages/UserAgreementPage"
+  ]
+}

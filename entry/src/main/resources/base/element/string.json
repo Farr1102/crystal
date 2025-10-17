@@ -1,0 +1,64 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Crystal晶算智典 - 高性能优雅编程的交互式实验室"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Crystal语言学习与实践平台"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Crystal晶算智典"
+    },
+    {
+      "name": "app_name",
+      "value": "Crystal晶算智典"
+    },
+    {
+      "name": "tab_guide",
+      "value": "指南"
+    },
+    {
+      "name": "tab_lab",
+      "value": "实验室"
+    },
+    {
+      "name": "tab_concurrent",
+      "value": "并发"
+    },
+    {
+      "name": "tab_project",
+      "value": "项目"
+    },
+    {
+      "name": "ruby_vs_crystal",
+      "value": "Ruby vs Crystal"
+    },
+    {
+      "name": "type_inference",
+      "value": "类型推理"
+    },
+    {
+      "name": "macro_expansion",
+      "value": "宏展开"
+    },
+    {
+      "name": "fiber_channel",
+      "value": "纤程通信"
+    },
+    {
+      "name": "performance_test",
+      "value": "性能测试"
+    },
+    {
+      "name": "code_migration",
+      "value": "代码迁移"
+    },
+    {
+      "name": "web_framework",
+      "value": "Web框架"
+    }
+  ]
+}
